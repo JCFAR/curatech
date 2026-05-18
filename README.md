@@ -8,7 +8,7 @@ Demo: https://curatech-289ec.web.app
 
 Video: https://youtu.be/NVqmihwKgxI
 
-Repository: TODO_ADD_GITHUB_URL
+Repository: https://github.com/JCFAR/curatech
 
 ## Why CuraTech
 
