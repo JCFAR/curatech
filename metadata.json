@@ -1,0 +1,9 @@
+{
+  "name": "CuraTech",
+  "description": "A clinical support tool for AI-assisted wound monitoring, evolution charts, and structured follow-up metrics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}

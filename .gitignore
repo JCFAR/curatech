@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.firebase/
+
+# Native build outputs
+android/.gradle/
+android/**/build/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*admin*.json
+*service-account*.json
+firebase-service-account*.json
+google-application-credentials*.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
